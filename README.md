@@ -46,10 +46,54 @@ As we can see since 1/1/2023, churned customers have slowly gone up while new su
 
 
 
+** Active Subscribers & Revenue Analysis
+<img width="1016" height="810" alt="image" src="https://github.com/user-attachments/assets/95d304da-3ba7-4519-82d4-23f367a6ab13" />
+The interactive parameters give stakeholders ability to slice the data for certain month so see the top performing regions and plans by revenue and active subscribers. This report also works for looking at certain year performance regarding revenue and active subscribers.
+
+**Active subscribers by Plan Analysis
+<img width="996" height="797" alt="image" src="https://github.com/user-attachments/assets/9deba47e-e54b-4fb9-aa37-79711e5d1456" />
+We have discovered the fact that active subs for the standard plan, has always ranked as No1 since Streamflow started collecting data, while student plans have the lowest active subscriber count. Throughout this entire 36-month period (2023- 2026) The interesting fact that we discovered is there remained a steady gap between active subs for each plan, meaning on the lowest month for standard plan still tops any month for the basic plan. The order is standard > basic > premium > family -> student
+
+The 2nd chart shows MoM% through month by all plans, showing the change in all plans has remained relatively the same.
+The 3rd chart allows you to filter by year, so you can tell the change in 2023 is way more drastic than change in 2026. As a growing streaming company, it’s normal to experience rapid growth in the beginning and have slower growth as the company starts to mature.
+The purpose of 3rd chart is to report the actual number and % of changes for standard reporting. Example: student plan still ranks the lowest in active subscriber count as 803 and experienced a drop of 0.5% compared to the previous month.
+###################################################################
+StreamFlow Marketing Analytics KPIs
+<img width="982" height="783" alt="image" src="https://github.com/user-attachments/assets/e312c85b-e646-486e-a2d4-460af8246f94" />
+Disclaimer: Noticed that the most recent marketing data was April 2026, clearly missing data from May-September 2026. I'm reaching to marketing team to collect missing, so I can further study the correlation between marketing metrics with decline in new subscribers.
+For now, I've created the KPIs for the most recent month-April 2026 as well as the overall trends for marketing spend, CAC, ROAS and conversion rate. CAC has gone up drastically over time with Jan 2026 spending $504.5 to acquire one subscriber, comparing to only $51 to acquire one customer in Jan 2023, which is not cost efficient for Streamflow. Conversion rate has declined from 24.71% to 2.54% since Jan 2026. We have seen a slight uptick to 10.67% in April 2026. However, we're going to slice conversion rate and CAC by platform and campaign to uncover the issue.
+******** 
+**need to further analyze conversion rate and slice and dice by channel? and CAC so we can understand what area caused it.
+
+
+ROAS & CAC Analysis by Platform and Campaign
+<img width="991" height="808" alt="image" src="https://github.com/user-attachments/assets/122b4f3c-1296-4f32-a2f1-ef194394de45" />
+This report gives stakeholder the ability to spot the top performing campaign and platform regarding ROAS and CAC. Locate highest CAC platform and campaigns to bring down the cost. Locate lowest ROAS platform and campaign to make adjustments.
 
 
 
+NEED TO ADD MARKETING FUNNEL?
 
+
+###################################################################
+**Build churn prediction model using logistic regression- Python
+Goal: Streamflow wants to use customer behavioral data such as monthly viewing mins, MoM% change in viewing mins, tenure months to predict if a customer will churn next month, so we can target the high-risk churn subscribers then send out discount offers or survey to understand the reason for churns.
+Phase 1:
+Variables: tenure months, monthly watched min, active days per month, viewing session per month, total ticket count, negative ticket count, Previous month min watched and MoM% change in viewing minuates.
+Target variable: next month churn flag (0: not churn, 1: churned) Note: the months that are considered as new month, no previous watched records, we mark previous month watched min 0 for now.
+Conclusion: despite high accuracy of 92% from churn prediction model, confusion matrix shows that model always predicts not churn no matter what the pattern is. By examining the coefficients of this model, tenure months dominates all other variables which is -1.22, meaning the longer a customer stays, less likely they churn. However, other coefficients are very tiny to make judgement. This indicates that more research needs to be done. 
+Phase 2 is focused on developing new features.
+
+Phase 2: Incorporated flags such as new customer flag/ tenure months, low engagement flag, no viewing flag (not including both tenure months with new customer flag in the same model to prevent multicollinearity)
+Then we trained the model with all new features added with new customer flag only vs all new features with tenure months only. Also removing ticket count, negative ticket but preserving negative ticket flag. Removing MoM% change in viewing mins, previous month viewing mins due to have incorrect values for the new months.
+Final model used:
+Variables:
+LowEngagementFlag, MonthlyMins, HadNegativeTicketFlag, ActiveDayPerMonth, ViewingSessPerMonth, NoViewingFlag, ViewingDeclineFlag, NoViewingLastMonthFlag, TenureMonths
+Target variables: Churn next month flag
+<img width="463" height="302" alt="image" src="https://github.com/user-attachments/assets/4d33396e-087e-46ed-a7c7-c2a79a6378de" />
+<img width="247" height="167" alt="image" src="https://github.com/user-attachments/assets/15bad6a6-d4ef-4e30-b44d-6a213bfa082b" />
+
+Conclusion: tenure month is the variable that influences customer churn the most. The subscribers who have stayed with the company longer tend to less likely to churn. Low engagement flag is another indicator, meaning the subscribers who watch less than 60min a month is more likely to churn.
 
 
 
