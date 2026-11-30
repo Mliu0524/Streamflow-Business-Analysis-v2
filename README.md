@@ -79,8 +79,17 @@ Right side of the dashboard displays current month retention rate and retention 
 
 <img width="572" height="727" alt="image" src="https://github.com/user-attachments/assets/d68ac4b8-c4c0-46e9-aeae-02a3b7968bb8" />
 
+
+###################################################################
 NEED TO ADD MARKETING FUNNEL?
 
+###################################################################
+Active User Viewing Engagement Analysis
+<img width="1006" height="762" alt="image" src="https://github.com/user-attachments/assets/d982217c-b547-4605-a5e9-00ba509e2293" />
+
+This dashboard showcases the analysis of actively engaging users (who had viewing activities) It allows stakeholders to select a certain month to display engagement rate, which is the percentage of users had activities viewing out of all the active subscriptions(not cancelled subscriptions) By using date parameters, stakeholders can see the most popular genres watched by user each month. out of the actively viewing subscribers, the percentage user who completes the show is ranging from 58.8% to 65.54%. This shows that Streamflow is an app that's still growing, started to be introduced to customers in the market. 
+
+Conclusion: The percentage of actively viewing users take good portion of entire active subscription, ranging from 66.56% to 98.81%. However, the number of sessions watched by user each month is very low. Our goal next is to come up with reward program to encourage users to watch, as well as putting out survey to understand customer's favorite alternate streaming app and ways to improve Streamflow viewing experience, such as targeting the correct demographic with their interested content, putting out new releases and fan favorite for shows and movies. Based on the viewing sessions per user by month, it indicates that this isn't an app that's mainstreamed like Netflix or Hulu. Making plans to target niche users, use price advantage and understand how marketing affects the business is the way to grow in today's market right now.
 
 ###################################################################
 **Build churn prediction model using logistic regression- Python
