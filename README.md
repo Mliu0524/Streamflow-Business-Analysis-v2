@@ -80,15 +80,16 @@ This report gives stakeholder the ability to spot the top performing campaign an
 
 
 Subscriber retention & Subscriber Health
-<img width="1008" height="802" alt="image" src="https://github.com/user-attachments/assets/7f01e8e3-038b-4d92-a809-11d383d9cd2a" />
-Left side of the dashboard serves the purpose of showcasing CLV to date (till September 2026) average customer tenure months and current month active subscriber count.
+<img width="990" height="798" alt="image" src="https://github.com/user-attachments/assets/650b6c88-2534-4f85-9065-2948fe36fe7c" />
+
+Left side of the dashboard serves the purpose of showcasing comparison between avg CLV vs CAC by month, average customer tenure months and current month active subscriber count.
 Right side of the dashboard displays current month retention rate and retention heatmap with option to adjust year and month to see retention after a certain period within each cohort size. Cohort month: the month a customer first signed up. Cohort size: a group of subscribers that first signed up in the same month. See screenshot below for example: choose 1 year (2024), the heatmap shows percentage of subscribers still active since first signed up (click on report to see the retention%) The customers who signed up in October, Jan and July have the highest retention rate after a year.
 
 <img width="572" height="727" alt="image" src="https://github.com/user-attachments/assets/d68ac4b8-c4c0-46e9-aeae-02a3b7968bb8" />
 
 
 ###################################################################
-NEED TO ADD MARKETING FUNNEL?
+
 
 ###################################################################
 Active User Viewing Engagement Analysis
