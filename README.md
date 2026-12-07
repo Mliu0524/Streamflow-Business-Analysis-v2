@@ -103,7 +103,7 @@ Conclusion: The percentage of actively viewing users take good portion of entire
 ###################################################################
 
 EDA:
-Before diving into using logistic regression predicting churns, let's do some exploratory data analysis to confirm the accuracy for SQL output and understand this dataset on a higher level.
+Before diving into using logistic regression predicting churns, let's do some exploratory data analysis to confirm the accuracy for SQL output and understand this dataset on a higher level, including correlations between features and features vs target variable, so we can eliminate redundant features 
 
 <img width="639" height="557" alt="image" src="https://github.com/user-attachments/assets/de586f73-7fc0-4b74-89fb-862ebf6072ac" />
 The customer LTV histogram:
