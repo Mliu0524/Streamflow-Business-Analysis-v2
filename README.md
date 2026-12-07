@@ -101,10 +101,32 @@ This dashboard showcases the analysis of actively engaging users (who had viewin
 Conclusion: The percentage of actively viewing users take good portion of entire active subscription, ranging from 66.56% to 98.81%. However, the number of sessions watched by user each month is very low. Our goal next is to come up with reward program to encourage users to watch, as well as putting out survey to understand customer's favorite alternate streaming app and ways to improve Streamflow viewing experience, such as targeting the correct demographic with their interested content, putting out new releases and fan favorite for shows and movies. Based on the viewing sessions per user by month, it indicates that this isn't an app that's mainstreamed like Netflix or Hulu. Making plans to target niche users, use price advantage and understand how marketing affects the business is the way to grow in today's market right now.
 
 ###################################################################
+
 EDA:
 Before diving into using logistic regression predicting churns, let's do some exploratory data analysis to confirm the accuracy for SQL output and understand this dataset on a higher level.
 
-<img width="637" height="556" alt="image" src="https://github.com/user-attachments/assets/f54c0132-7d5d-467c-83fb-ddaba217b572" />
+<img width="639" height="557" alt="image" src="https://github.com/user-attachments/assets/de586f73-7fc0-4b74-89fb-862ebf6072ac" />
+The customer LTV histogram:
+Customer lifetime value is positively skewed, with most customers generating between approximately $100 and $700 in revenue over their lifetime. A smaller group of highly valuable customers contributes substantially higher LTV, indicating that customer value is not evenly distributed across the subscriber base.
+
+<img width="636" height="558" alt="image" src="https://github.com/user-attachments/assets/5ce67e6d-fbf8-4045-ac5f-0d7a2672c3ed" />
+
+Correlation analysis:
+A correlation matrix was used to measure the strength of relationships between customer attributes and lifetime value.
+
+Key findings:
+Customer tenure showed the strongest relationship with LTV (r = 0.76), indicating that subscribers who remain active longer generate significantly more revenue over their lifetime.
+Viewing activity metrics, including total minutes watched and active viewing days, demonstrated moderate positive relationships with LTV (r1 ≈ 0.53, r2 ≈ 0.54), suggesting that highly engaged subscribers tend to generate higher LTV. However, collinearity was spotted in this situation, meaning we should only keep either total minutes watched or active viewing days in analysis. I chose total mins watched for training multiple regression model.
+Support ticket metrics showed relatively weak relationships with LTV (rt ≈ 0.15, rn ≈ 0.10), indicating customer support experience was not major drivers of customer value.
+
+<img width="638" height="555" alt="image" src="https://github.com/user-attachments/assets/26328fb5-4913-413e-9b5a-a27201f60e84" />
+
+A scatterplot of customer tenure and lifetime value revealed a clear positive relationship between subscription tenure months and customer lifetime value.
+As tenure increased, generally customer lifetime value increases. For customers that have similar tenure months, LTV still varies due to plan selection.
+
+<img width="639" height="558" alt="image" src="https://github.com/user-attachments/assets/8091dfbd-b9eb-4005-b4c3-db9e1a387a5d" />
+The second scatterplot examined total minutes watched against customer lifetime value.
+Customers with higher viewing activity generally exhibited higher lifetime values, supporting the hypothesis that engagement contributes to long-term revenue growth. However, total watch time alone can't determine LTV as we spotted many subscribers watched consecutively but unsubscribe or come back after some time.
 
 ###################################################################
 
