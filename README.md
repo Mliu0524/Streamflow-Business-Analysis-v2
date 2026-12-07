@@ -14,6 +14,7 @@ Marketing Campaign affectiveness
 Top performing platform/ channel and campaign by CAC, ROAS and coversion rate
 Viewing engagement and behavior
 Ability to predict churn before customers leaving
+What are the factors that influence customer lifetime value? revenue drivers?
 
 Technique and tools used for this project:
 
@@ -98,6 +99,12 @@ Active User Viewing Engagement Analysis
 This dashboard showcases the analysis of actively engaging users (who had viewing activities) It allows stakeholders to select a certain month to display engagement rate, which is the percentage of users had activities viewing out of all the active subscriptions(not cancelled subscriptions) By using date parameters, stakeholders can see the most popular genres watched by user each month. out of the actively viewing subscribers, the percentage user who completes the show is ranging from 58.8% to 65.54%. This shows that Streamflow is an app that's still growing, started to be introduced to customers in the market. 
 
 Conclusion: The percentage of actively viewing users take good portion of entire active subscription, ranging from 66.56% to 98.81%. However, the number of sessions watched by user each month is very low. Our goal next is to come up with reward program to encourage users to watch, as well as putting out survey to understand customer's favorite alternate streaming app and ways to improve Streamflow viewing experience, such as targeting the correct demographic with their interested content, putting out new releases and fan favorite for shows and movies. Based on the viewing sessions per user by month, it indicates that this isn't an app that's mainstreamed like Netflix or Hulu. Making plans to target niche users, use price advantage and understand how marketing affects the business is the way to grow in today's market right now.
+
+###################################################################
+EDA:
+Before diving into using logistic regression predicting churns, let's do some exploratory data analysis to confirm the accuracy for SQL output and understand this dataset on a higher level.
+
+<img width="637" height="556" alt="image" src="https://github.com/user-attachments/assets/f54c0132-7d5d-467c-83fb-ddaba217b572" />
 
 ###################################################################
 
