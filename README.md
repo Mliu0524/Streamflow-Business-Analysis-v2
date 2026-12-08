@@ -129,6 +129,23 @@ The second scatterplot examined total minutes watched against customer lifetime 
 Customers with higher viewing activity generally exhibited higher lifetime values, supporting the hypothesis that engagement contributes to long-term revenue growth. However, total watch time alone can't determine LTV as we spotted many subscribers watched consecutively but unsubscribe or come back after some time.
 
 ###################################################################
+Use Multiple Linear Regression to understand what drives Customer Lifetime Value
+
+I used scikit-learn to evaluate predictive performance using a train/test split, which produced an R² of approximately 0.59. I then used statsmodels to interpret the regression coefficients and statistical significance. The statsmodels output showed that tenure was the only significant predictor of customer lifetime value over engagement and IT support experience.
+<img width="272" height="52" alt="image" src="https://github.com/user-attachments/assets/834e0589-f0fb-4995-bc27-ec6b10759d8f" />
+
+<img width="1009" height="468" alt="image" src="https://github.com/user-attachments/assets/dbcb3196-9478-4ab7-9cb9-48a9fc613dfc" />
+
+
+Conclusion:
+The overall regression model was statistically significant (Prob(F-statistic) < 0.001) and explained approximately 58% of the variation in customer lifetime value (R² = 0.576). However, tenure was the only statistically significant predictor (p < 0.001). Engagement and support metrics were not significant after controlling for tenure, suggesting that customer longevity is the primary driver of LTV within the StreamFlow dataset.
+
+
+Important takeaways:
+Tableau dashboard showed that revenue growth tracked closely with active subscriber growth, since ARPU stayed the same over the years, highlighting the importance of maintaining a large active customer base. Customer-level regression analysis reinforced this finding by identifying tenure as the strongest predictor of customer lifetime value (β = 17.26, p < 0.001). Together, these analysis suggest that retention is the primary driver of both individual customer value and overall business revenue growth.
+
+###################################################################
+
 
 Build churn prediction model using logistic regression-Python
 
